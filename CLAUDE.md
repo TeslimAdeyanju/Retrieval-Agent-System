@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A portfolio project (started from the DataTalks.Club LLM Zoomcamp) that builds a retrieval agent system step by step. Work is organized into numbered module folders (`01_rag_foundations/`, `02_vector_search/` — the latter is currently empty). The numbered folder names are intentional learning-stage labels, not Python packages.
+A portfolio project (started from the DataTalks.Club LLM Zoomcamp) that builds a retrieval agent system step by step. Work is organized into numbered module folders (currently only `01_rag_foundations/`). The numbered folder names are intentional learning-stage labels, not Python packages.
 
 ## Environments
 
